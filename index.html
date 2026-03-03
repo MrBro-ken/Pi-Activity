@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Historia del Número Pi</title>
+
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="math-bg">
+π ∑ √ ∞ π ∑ √ ∞ π ∑ √ ∞
+</div>
+
+<header>
+<h1>La Historia Infinita del Número π</h1>
+<p>Un viaje matemático desde la antigüedad hasta la era digital</p>
+</header>
+
+<section>
+<h2>Orígenes Antiguos</h2>
+<p>
+Las primeras aproximaciones de π surgieron en Babilonia y Egipto hace más de 4,000 años.
+Estas civilizaciones ya comprendían la relación entre el diámetro y la circunferencia.
+</p>
+<img src="babilonia.jpg" alt="Matemáticas antiguas">
+</section>
+
+<section>
+<h2>Arquímedes y la Revolución Griega</h2>
+<p>
+Arquímedes utilizó polígonos inscritos y circunscritos para aproximar π con gran precisión,
+estableciendo uno de los primeros métodos matemáticos rigurosos.
+</p>
+<img src="arquimedes.jpg" alt="Arquímedes">
+</section>
+
+<section>
+<h2>La Era Moderna</h2>
+<p>
+William Jones introdujo el símbolo π en 1706 y Leonhard Euler lo popularizó en la comunidad científica.
+</p>
+<img src="euler.jpg" alt="Leonhard Euler">
+</section>
+
+<section>
+<h2>La Era Digital</h2>
+<p>
+Hoy, las supercomputadoras han calculado billones de decimales de π,
+demostrando el avance tecnológico y matemático de la humanidad.
+</p>
+<img src="supercomputadora.jpg" alt="Supercomputadora">
+</section>
+
+<section>
+<h2>Explora 100,000 Decimales de π</h2>
+
+<p>Pulsa el botón para cargar los primeros 100,000 decimales del número π.</p>
+
+<button id="mainBtn" class="pi-btn" onclick="togglePi(this)">
+    <span class="btn-text">Cargar 100,000 Decimales</span>
+    <span class="loader"></span>
+</button>
+
+<p id="contador"></p>
+<div id="pi-container"></div>
+
+</section>
+
+<section>
+<h2>Área de Ejercicios Interactivos con π</h2>
+
+<!-- Botones de pestañas -->
+<div class="tabs">
+    <button class="tab-btn active" onclick="openTab(event, 'circ')">Circunferencia</button>
+    <button class="tab-btn" onclick="openTab(event, 'area')">Área</button>
+</div>
+
+<!-- Contenido de las pestañas -->
+<div id="circ" class="tab-content">
+    <p>Fórmula: <strong>C = 2 × π × r</strong></p>
+    <p id="preguntaCirc"></p>
+    <input type="number" id="respuestaCirc" placeholder="Ingresa tu respuesta">
+    <button onclick="verificarCirc()">Verificar</button>
+    <p id="feedbackCirc"></p>
+    <button onclick="generarCirc()">Nuevo Ejercicio</button>
+</div>
+
+<div id="area" class="tab-content" style="display:none;">
+    <p>Fórmula: <strong>A = π × r²</strong></p>
+    <p id="preguntaArea"></p>
+    <input type="number" id="respuestaArea" placeholder="Ingresa tu respuesta">
+    <button onclick="verificarArea()">Verificar</button>
+    <p id="feedbackArea"></p>
+    <button onclick="generarArea()">Nuevo Ejercicio</button>
+</div>
+</section>
+
+<section>
+<h2>Calculadora de π</h2>
+<p>Introduce un valor y elige qué deseas calcular:</p>
+
+<div class="calculator">
+    <input type="number" id="calcInput" placeholder="Ingresa un número (radio o diámetro)">
+    
+    <select id="calcType">
+        <option value="circ">Circunferencia (C = 2 × π × r)</option>
+        <option value="area">Área (A = π × r²)</option>
+    </select>
+    
+    <button onclick="calcularPi()">Calcular</button>
+    <p id="calcResult"></p>
+</div>
+</section>
+
+<footer>
+© 2026 Historia del Número Pi | Proyecto Matemático
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

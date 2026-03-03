@@ -1,0 +1,240 @@
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+    overflow-x: hidden;
+}
+
+header{
+    text-align:center;
+    padding:100px 20px;
+    background: linear-gradient(135deg,#1e3a8a,#0f172a);
+}
+
+h1{
+    font-size:3rem;
+    text-shadow:0 0 20px #3b82f6;
+}
+
+header p{
+    font-size:1.2rem;
+    opacity:0.8;
+}
+
+section{
+    padding:60px 15%;
+}
+
+h2{
+    color:#60a5fa;
+    border-bottom:2px solid #3b82f6;
+    padding-bottom:10px;
+    margin-bottom:20px;
+}
+
+p{
+    line-height:1.6;
+    font-size:1.1rem;
+}
+
+img{
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+    margin:20px 0;
+    box-shadow:0 0 20px #3b82f6;
+    transition: transform 0.4s ease;
+}
+
+img:hover{
+    transform: scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#020617;
+    font-size:0.9rem;
+}
+
+.math-bg{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    opacity:0.05;
+    font-size:80px;
+    text-align:center;
+    z-index:-1;
+}
+
+#pi-container{
+    margin-top:20px;
+    padding:20px;
+    background:#020617;
+    border-radius:10px;
+    max-height:350px;
+    overflow-y:auto;
+    font-size:0.85rem;
+    line-height:1.4;
+    border:1px solid #3b82f6;
+    color:#60a5fa;
+    word-break:break-all;
+}
+
+#contador{
+    margin-top:15px;
+    font-weight:600;
+    color:#3b82f6;
+}
+
+.pi-btn{
+    position:relative;
+    padding:14px 30px;
+    font-size:1rem;
+    font-weight:600;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:linear-gradient(45deg,#3b82f6,#60a5fa);
+    color:white;
+    overflow:hidden;
+    transition:all 0.3s ease;
+    box-shadow:0 0 15px #3b82f6;
+}
+
+.pi-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 25px #60a5fa;
+}
+
+.pi-btn:active{
+    transform:scale(0.95);
+}
+
+.loader{
+    width:18px;
+    height:18px;
+    border:3px solid white;
+    border-top:3px solid transparent;
+    border-radius:50%;
+    display:none;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    to{
+        transform:rotate(360deg);
+    }
+}
+/* Tabs botones */
+.tabs{
+    margin:20px 0;
+}
+
+.tab-btn{
+    padding:10px 20px;
+    margin-right:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#3b82f6;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.tab-btn:hover{
+    background:#60a5fa;
+}
+
+.tab-btn.active{
+    background:#60a5fa;
+    box-shadow:0 0 10px #3b82f6;
+}
+
+/* Contenido de pestañas */
+.tab-content{
+    padding:20px 0;
+}
+
+.tab-content input{
+    padding:10px;
+    border-radius:6px;
+    border:none;
+    width:200px;
+}
+
+.tab-content button{
+    padding:10px 20px;
+    margin-left:10px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    background:#3b82f6;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.tab-content button:hover{
+    background:#60a5fa;
+}
+
+.tab-content p{
+    margin-top:15px;
+    font-weight:600;
+}
+/* Botones "Nuevo ejercicio" y verificar ya están cubiertos por .tab-content button */
+.tab-content button.new-exercise{
+    background:#0ea5e9;
+    margin-top:10px;
+}
+.tab-content button.new-exercise:hover{
+    background:#3b82f6;
+}
+.tab-content p strong{
+    color:#facc15; /* Amarillo brillante */
+    font-size:1.1rem;
+}
+.calculator{
+    margin-top:20px;
+    padding:20px;
+    background:#020617;
+    border-radius:10px;
+    max-width:400px;
+    box-shadow:0 0 20px #3b82f6;
+}
+
+.calculator input, .calculator select{
+    padding:10px;
+    margin-right:10px;
+    margin-bottom:10px;
+    border-radius:6px;
+    border:none;
+    width:150px;
+}
+
+.calculator button{
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    background:#3b82f6;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.calculator button:hover{
+    background:#60a5fa;
+}
+
+#calcResult{
+    margin-top:15px;
+    font-weight:600;
+    color:#facc15; /* amarillo para destacar */
+}
